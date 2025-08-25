@@ -1,0 +1,29 @@
+{
+    "type": "object",
+    "required": ["data", "pagination", "meta"],
+    "properties": {
+      "data": { "type": "array" },
+      "pagination": {
+        "type": "object",
+        "required": ["count", "offset"],
+        "properties": {
+          "total_count": { "type": "integer" },
+          "count": { "type": "integer" },
+          "offset": { "type": "integer" }
+        },
+        "additionalProperties": true
+      },
+      "meta": {
+        "type": "object",
+        "required": ["status", "msg", "response_id"],
+        "properties": {
+          "status": { "type": "integer" },
+          "msg": { "type": "string" },
+          "response_id": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "additionalProperties": true
+  }
+  
